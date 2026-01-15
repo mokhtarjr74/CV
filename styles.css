@@ -1,0 +1,418 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 40px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Download Button */
+.download-section {
+    position: sticky;
+    top: 20px;
+    z-index: 100;
+    margin-bottom: 20px;
+    text-align: right;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+}
+
+.download-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.download-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.name {
+    font-size: 2.5em;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.title {
+    font-size: 1.3em;
+    font-weight: 400;
+    color: #667eea;
+    margin-bottom: 15px;
+}
+
+.contact-info {
+    font-size: 0.95em;
+    color: #555;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    align-items: center;
+}
+
+.contact-info a {
+    color: #667eea;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: #764ba2;
+    text-decoration: underline;
+}
+
+.separator {
+    color: #ccc;
+    margin: 0 4px;
+}
+
+/* Sections */
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 1.4em;
+    font-weight: 600;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #667eea;
+}
+
+/* Summary */
+.summary-text {
+    font-size: 1em;
+    line-height: 1.8;
+    color: #444;
+    text-align: justify;
+}
+
+/* Skills */
+.skills-grid {
+    display: grid;
+    gap: 12px;
+}
+
+.skill-category {
+    font-size: 0.95em;
+    line-height: 1.7;
+    color: #444;
+}
+
+.skill-category strong {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Experience */
+.experience-item {
+    margin-bottom: 30px;
+}
+
+.experience-header {
+    margin-bottom: 12px;
+}
+
+.experience-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.job-title {
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.date {
+    font-size: 0.9em;
+    color: #667eea;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.company-row {
+    display: flex;
+    gap: 10px;
+    font-size: 0.95em;
+    color: #666;
+    flex-wrap: wrap;
+}
+
+.company {
+    font-weight: 500;
+    color: #555;
+}
+
+.location {
+    color: #888;
+}
+
+.experience-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.experience-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.experience-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+/* Education */
+.education-item {
+    margin-bottom: 20px;
+}
+
+.education-header {
+    margin-bottom: 8px;
+}
+
+.education-title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.degree {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.education-details {
+    display: flex;
+    gap: 10px;
+    font-size: 0.95em;
+    color: #666;
+    flex-wrap: wrap;
+}
+
+.degree-type {
+    color: #555;
+}
+
+/* Certifications & Training */
+.certifications-list,
+.training-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.certifications-list li,
+.training-list li {
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #444;
+    padding-left: 20px;
+    position: relative;
+}
+
+.certifications-list li::before,
+.training-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Projects */
+.project-item {
+    margin-bottom: 20px;
+}
+
+.project-header {
+    margin-bottom: 12px;
+}
+
+.project-title-row {
+    margin-bottom: 5px;
+}
+
+.project-title {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.project-details {
+    display: flex;
+    gap: 10px;
+    font-size: 0.9em;
+    color: #666;
+    flex-wrap: wrap;
+}
+
+.project-type {
+    color: #555;
+}
+
+.project-platform {
+    color: #888;
+}
+
+.project-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.project-list li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.project-list li::before {
+    content: "▸";
+    position: absolute;
+    left: 0;
+    color: #667eea;
+    font-weight: bold;
+}
+
+/* Personal Skills */
+.personal-skills {
+    font-size: 0.95em;
+    line-height: 1.8;
+    color: #444;
+}
+
+/* Languages */
+.languages-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.languages-list li {
+    margin-bottom: 8px;
+    line-height: 1.7;
+    color: #444;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .container {
+        padding: 20px;
+        margin: 10px;
+    }
+
+    .name {
+        font-size: 2em;
+    }
+
+    .title {
+        font-size: 1.1em;
+    }
+
+    .contact-info {
+        font-size: 0.85em;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .separator {
+        display: none;
+    }
+
+    .experience-title-row,
+    .education-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .date {
+        font-size: 0.85em;
+    }
+
+    .download-section {
+        position: relative;
+        text-align: center;
+    }
+
+    .download-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .container {
+        box-shadow: none;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .download-section {
+        display: none;
+    }
+}

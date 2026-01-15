@@ -9,202 +9,382 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <div class="container">
-        <!-- Download Button -->
-        <div class="download-section">
-            <a href="Ahmed-cv.pdf" download="Ahmed-Mokhtar-CV.pdf" class="download-btn">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                    <polyline points="7 10 12 15 17 10"></polyline>
-                    <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-                Download PDF
-            </a>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">AM</div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="Ahmed-cv.pdf" download="Ahmed-Mokhtar-CV.pdf" class="download-btn-nav">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
         </div>
+    </nav>
 
-        <!-- Header -->
-        <header class="header">
-            <h1 class="name">Ahmed Mokhtar</h1>
-            <h2 class="title">DevOps Engineer</h2>
-            <div class="contact-info">
-                <a href="tel:+201119816444">+201119816444</a>
-                <span class="separator">|</span>
-                <a href="mailto:ahmed.mokhtar.jr@gmail.com">ahmed.mokhtar.jr@gmail.com</a>
-                <span class="separator">|</span>
-                <a href="https://www.linkedin.com/in/ahmed-mokhtar-jr/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ahmed-mokhtar-jr</a>
-                <span class="separator">|</span>
-                <a href="https://github.com/mokhtarjr74" target="_blank" rel="noopener noreferrer">github.com/mokhtarjr74</a>
-            </div>
-        </header>
-
-        <!-- Professional Summary -->
-        <section class="section">
-            <h2 class="section-title">Professional Summary</h2>
-            <p class="summary-text">
-                DevOps Engineer specializing in cloud-native platforms, container orchestration, and automation. 
-                Hands-on experience deploying and scaling modern applications using Kubernetes, CI/CD, and Infrastructure 
-                as Code (IaC). Passionate about delivering reliable, high-availability solutions and optimizing infrastructure.
-            </p>
-        </section>
-
-        <!-- Technical Skills -->
-        <section class="section">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <strong>Cloud & Kubernetes:</strong> ACK, EKS, OKE, Helm, Docker, AWS, Oracle Cloud, Alibaba Cloud, Azure Fundamentals
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="greeting">Hello, I'm</span>
+                    <span class="name-highlight">Ahmed Mokhtar</span>
+                </h1>
+                <p class="hero-subtitle">
+                    <span class="typing-text" id="typingText"></span>
+                    <span class="cursor">|</span>
+                </p>
+                <p class="hero-description">
+                    DevOps Engineer specializing in cloud-native platforms, container orchestration, and automation. 
+                    Passionate about delivering reliable, high-availability solutions.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#experience" class="btn btn-secondary">View Experience</a>
                 </div>
-                <div class="skill-category">
-                    <strong>Infrastructure as Code:</strong> Terraform, Pulumi, Ansible, FluxCD
-                </div>
-                <div class="skill-category">
-                    <strong>CI/CD & GitOps:</strong> GitHub Actions, Jenkins, FluxCD, GitLab CI
-                </div>
-                <div class="skill-category">
-                    <strong>Kubernetes Operators & Tools:</strong> KEDA, Cluster Autoscaler, Descheduler, Cert-Manager, Sealed Secrets, CrunchyData PostgreSQL Operator (PGO)
-                </div>
-                <div class="skill-category">
-                    <strong>Observability & Monitoring:</strong> Prometheus, Grafana, Loki, Sentry, ScoutAPM, Cloud Monitor, AlertManager
-                </div>
-                <div class="skill-category">
-                    <strong>Workflow & Messaging:</strong> Apache Airflow, RabbitMQ, Celery
-                </div>
-                <div class="skill-category">
-                    <strong>Networking & Virtualization:</strong> CCNA, VMware vSphere, Linux Administration, Bash Scripting, Nginx Ingress
-                </div>
-                <div class="skill-category">
-                    <strong>Programming & Development:</strong> Python, Django, Angular, TypeScript, Bash, YAML
-                </div>
-                <div class="skill-category">
-                    <strong>Databases & Analytics:</strong> PostgreSQL, Cube.js, BigQuery, Redis
-                </div>
-                <div class="skill-category">
-                    <strong>Security & DevSecOps:</strong> Bandit (SAST), OWASP ZAP (DAST), Secrets Management
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/ahmed-mokhtar-jr/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://github.com/mokhtarjr74" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:ahmed.mokhtar.jr@gmail.com" class="social-link" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
                 </div>
             </div>
-        </section>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <i class="fab fa-docker"></i>
+                    <span>Docker</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fab fa-kubernetes"></i>
+                    <span>K8s</span>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="fab fa-aws"></i>
+                    <span>AWS</span>
+                </div>
+                <div class="floating-card card-4">
+                    <i class="fab fa-python"></i>
+                    <span>Python</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
 
-        <!-- Professional Experience -->
-        <section class="section">
-            <h2 class="section-title">Professional Experience</h2>
-            
-            <div class="experience-item">
-                <div class="experience-header">
-                    <div class="experience-title-row">
-                        <h3 class="job-title">DevOps Engineer</h3>
-                        <span class="date">Sep 2023 -- Present</span>
-                    </div>
-                    <div class="company-row">
-                        <span class="company">Elham.sa</span>
-                        <span class="location">Remote (Riyadh, SA)</span>
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <p>
+                        I'm a DevOps Engineer with hands-on experience deploying and scaling modern applications 
+                        using Kubernetes, CI/CD, and Infrastructure as Code (IaC). I specialize in cloud-native 
+                        platforms and automation, ensuring 99.9% uptime for 500+ tenants across multiple cloud providers.
+                    </p>
+                    <p>
+                        My expertise includes multi-cloud infrastructure management (AWS, Oracle Cloud, Alibaba Cloud), 
+                        implementing DevSecOps practices, and optimizing infrastructure costs while maintaining 
+                        high performance SLAs.
+                    </p>
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">+ Tenants</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="99.9">0</div>
+                            <div class="stat-label">% Uptime</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number" data-target="20">0</div>
+                            <div class="stat-label">% Cost Reduction</div>
+                        </div>
                     </div>
                 </div>
-                <ul class="experience-list">
-                    <li>Engineered and maintained Kubernetes clusters across AWS, Oracle Cloud, and Alibaba Cloud, ensuring 99.9% uptime and seamless scaling for 500+ tenants, reducing infrastructure costs by 20% through optimization strategies.</li>
-                    <li>Integrated DevSecOps practices by embedding Bandit (SAST) for Python security scanning and OWASP ZAP (DAST) vulnerability assessments into CI/CD pipelines, reducing security vulnerability escape rate and improving code quality metrics.</li>
-                    <li>Streamlined infrastructure provisioning and configuration using Terraform and Pulumi, reducing deployment time and minimizing manual intervention.</li>
-                    <li>Developed, built, and optimized CI/CD pipelines with GitHub Actions, gitlab-ci and FluxCD (GitOps), increasing release frequency and ensuring reliable, consistent application delivery.</li>
-                    <li>Designed and implemented an enhanced observability platform with Prometheus, Grafana, Loki, and Cloud Monitor, resulting in faster incident response time and proactive alerting.</li>
-                    <li>Performed comprehensive cluster resource optimization and capacity planning, analyzing pod resource requests vs. actual usage, and implementing descheduler policies to improve cluster efficiency and reduce costs.</li>
-                    <li>Troubleshot and resolved critical production issues, optimizing system reliability and minimizing downtime, resulting in 99.9% service availability across all production environments.</li>
-                    <li>Collaborated cross-functionally with development, QA, and operations teams to foster a culture of continuous improvement, implementing best practices that reduced deployment failures.</li>
-                    <li>Successfully executed technical migrations and major deployments in collaboration with clients, ensuring smooth transitions and maintaining data integrity.</li>
-                    <li>Implemented cost-saving strategies including rightsizing resources, leveraging auto-scaling policies, and optimizing cloud resource allocation, reducing monthly cloud infrastructure expenditure while maintaining performance SLAs.</li>
-                </ul>
-            </div>
-
-            <div class="experience-item">
-                <div class="experience-header">
-                    <div class="experience-title-row">
-                        <h3 class="job-title">Technical Support</h3>
-                        <span class="date">Nov 2021 -- Dec 2022</span>
-                    </div>
-                    <div class="company-row">
-                        <span class="company">E-Center for Recruitment Services</span>
-                        <span class="location">Egypt</span>
-                    </div>
-                </div>
-                <ul class="experience-list">
-                    <li>Monitored workload using Hyper-V, addressed technical issues, and maintained system reliability.</li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section class="section">
-            <h2 class="section-title">Education</h2>
-            <div class="education-item">
-                <div class="education-header">
-                    <div class="education-title-row">
-                        <h3 class="degree">Mansoura University, Faculty of Engineering</h3>
-                        <span class="date">Graduated: 2021</span>
-                    </div>
-                    <div class="education-details">
-                        <span class="degree-type">Bachelor's Degree in Communications and Computer Engineering</span>
-                        <span class="location">Mansoura, Egypt</span>
+                <div class="about-image" data-aos="fade-left">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Certifications -->
-        <section class="section">
-            <h2 class="section-title">Certifications</h2>
-            <ul class="certifications-list">
-                <li><strong>CKA:</strong> Certified Kubernetes Administrator (Linux Foundation)</li>
-                <li><strong>VCP:</strong> VMware Certified Professional - Data Center Virtualization</li>
-                <li><strong>AWS:</strong> Certified Cloud Practitioner</li>
-            </ul>
-        </section>
-
-        <!-- Training -->
-        <section class="section">
-            <h2 class="section-title">Training</h2>
-            <ul class="training-list">
-                <li><strong>National Telecommunication Institute (NTI):</strong> VMware Cloud on AWS Training Program (Feb 2023 -- May 2023)</li>
-                <li><strong>Coursera:</strong> DevOps on AWS Specialization</li>
-                <li><strong>Google:</strong> System Administration and IT Infrastructure Services</li>
-            </ul>
-        </section>
-
-        <!-- Projects -->
-        <section class="section">
-            <h2 class="section-title">Projects</h2>
-            <div class="project-item">
-                <div class="project-header">
-                    <div class="project-title-row">
-                        <h3 class="project-title">Cloud-Native Django Application Deployment & Monitoring</h3>
+    <!-- Skills Section -->
+    <section id="skills" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Technical Skills</h2>
+            <div class="skills-container">
+                <div class="skill-category-card" data-aos="fade-up" data-delay="0">
+                    <div class="skill-category-header">
+                        <i class="fab fa-cloud"></i>
+                        <h3>Cloud & Kubernetes</h3>
                     </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ACK</span>
+                        <span class="skill-tag">EKS</span>
+                        <span class="skill-tag">OKE</span>
+                        <span class="skill-tag">Helm</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Oracle Cloud</span>
+                        <span class="skill-tag">Alibaba Cloud</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card" data-aos="fade-up" data-delay="100">
+                    <div class="skill-category-header">
+                        <i class="fas fa-code"></i>
+                        <h3>Infrastructure as Code</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Terraform</span>
+                        <span class="skill-tag">Pulumi</span>
+                        <span class="skill-tag">Ansible</span>
+                        <span class="skill-tag">FluxCD</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card" data-aos="fade-up" data-delay="200">
+                    <div class="skill-category-header">
+                        <i class="fas fa-sync-alt"></i>
+                        <h3>CI/CD & GitOps</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">GitHub Actions</span>
+                        <span class="skill-tag">Jenkins</span>
+                        <span class="skill-tag">FluxCD</span>
+                        <span class="skill-tag">GitLab CI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card" data-aos="fade-up" data-delay="300">
+                    <div class="skill-category-header">
+                        <i class="fas fa-cogs"></i>
+                        <h3>Kubernetes Operators</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">KEDA</span>
+                        <span class="skill-tag">Cluster Autoscaler</span>
+                        <span class="skill-tag">Descheduler</span>
+                        <span class="skill-tag">Cert-Manager</span>
+                        <span class="skill-tag">Sealed Secrets</span>
+                        <span class="skill-tag">PGO</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card" data-aos="fade-up" data-delay="400">
+                    <div class="skill-category-header">
+                        <i class="fas fa-chart-line"></i>
+                        <h3>Observability</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Prometheus</span>
+                        <span class="skill-tag">Grafana</span>
+                        <span class="skill-tag">Loki</span>
+                        <span class="skill-tag">Sentry</span>
+                        <span class="skill-tag">Cloud Monitor</span>
+                    </div>
+                </div>
+
+                <div class="skill-category-card" data-aos="fade-up" data-delay="500">
+                    <div class="skill-category-header">
+                        <i class="fas fa-laptop-code"></i>
+                        <h3>Programming</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">Django</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Bash</span>
+                        <span class="skill-tag">YAML</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="job-title">DevOps Engineer</h3>
+                            <span class="timeline-date">Sep 2023 - Present</span>
+                        </div>
+                        <div class="company-info">
+                            <span class="company-name">Elham.sa</span>
+                            <span class="location">Remote (Riyadh, SA)</span>
+                        </div>
+                        <button class="expand-btn" onclick="toggleExperience(this)">
+                            <span class="expand-text">View Details</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="experience-details">
+                            <ul class="achievement-list">
+                                <li><i class="fas fa-check-circle"></i> Engineered and maintained Kubernetes clusters across AWS, Oracle Cloud, and Alibaba Cloud, ensuring 99.9% uptime for 500+ tenants</li>
+                                <li><i class="fas fa-check-circle"></i> Integrated DevSecOps practices with Bandit (SAST) and OWASP ZAP (DAST), reducing security vulnerability escape rate</li>
+                                <li><i class="fas fa-check-circle"></i> Streamlined infrastructure provisioning using Terraform and Pulumi, reducing deployment time</li>
+                                <li><i class="fas fa-check-circle"></i> Developed CI/CD pipelines with GitHub Actions and FluxCD (GitOps), increasing release frequency</li>
+                                <li><i class="fas fa-check-circle"></i> Designed observability platform with Prometheus, Grafana, and Loki</li>
+                                <li><i class="fas fa-check-circle"></i> Performed cluster resource optimization, identifying 2650m+ CPU savings opportunities</li>
+                                <li><i class="fas fa-check-circle"></i> Implemented cost-saving strategies, reducing monthly cloud infrastructure expenditure by 20%</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3 class="job-title">Technical Support</h3>
+                            <span class="timeline-date">Nov 2021 - Dec 2022</span>
+                        </div>
+                        <div class="company-info">
+                            <span class="company-name">E-Center for Recruitment Services</span>
+                            <span class="location">Egypt</span>
+                        </div>
+                        <div class="experience-details">
+                            <ul class="achievement-list">
+                                <li><i class="fas fa-check-circle"></i> Monitored workload using Hyper-V, addressed technical issues, and maintained system reliability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card" data-aos="zoom-in">
+                    <div class="project-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h3 class="project-title">Cloud-Native Django Application</h3>
+                    <p class="project-subtitle">High-Traffic Web Application on AWS EKS</p>
+                    <p class="project-description">
+                        Fully automated CI/CD pipeline with GitHub Actions and FluxCD for deploying high-traffic Django applications.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Django</span>
+                        <span class="tech-tag">AWS EKS</span>
+                        <span class="tech-tag">Terraform</span>
+                        <span class="tech-tag">FluxCD</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                        <span class="tech-tag">Prometheus</span>
+                    </div>
+                    <button class="project-btn" onclick="toggleProjectDetails(this)">
+                        <span>View Details</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
                     <div class="project-details">
-                        <span class="project-type">High-Traffic Web Application</span>
-                        <span class="project-platform">AWS EKS</span>
+                        <ul>
+                            <li>Executed fully automated CI/CD pipeline with GitHub Actions and FluxCD</li>
+                            <li>Utilized Terraform for reproducible infrastructure provisioning</li>
+                            <li>Integrated Nginx Ingress and CrunchyData PostgreSQL for high-availability</li>
+                            <li>Established comprehensive Prometheus & Grafana monitoring stack</li>
+                        </ul>
                     </div>
                 </div>
-                <ul class="project-list">
-                    <li>Executed a fully automated CI/CD pipeline with GitHub Actions and FluxCD to deploy a high-traffic Django application on AWS EKS.</li>
-                    <li>Utilized Terraform for reproducible infrastructure provisioning, eliminating configuration drift.</li>
-                    <li>Integrated Nginx Ingress for traffic routing and CrunchyData PostgreSQL and Redis for high-availability data and caching.</li>
-                    <li>Established a comprehensive Prometheus & Grafana stack for end-to-end monitoring and visualization of application metrics.</li>
-                </ul>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- Personal Skills -->
-        <section class="section">
-            <h2 class="section-title">Personal Skills</h2>
-            <p class="personal-skills">Passionate & willing to learn | Self-Motivated | Ambitious | Quick learner | Good communication skills</p>
-        </section>
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h3>Let's Connect</h3>
+                    <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about DevOps and cloud technologies.</p>
+                    <div class="contact-items">
+                        <a href="mailto:ahmed.mokhtar.jr@gmail.com" class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>ahmed.mokhtar.jr@gmail.com</span>
+                        </a>
+                        <a href="tel:+201119816444" class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+201119816444</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/ahmed-mokhtar-jr/" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+                        <a href="https://github.com/mokhtarjr74" target="_blank" rel="noopener noreferrer" class="contact-item">
+                            <i class="fab fa-github"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form" data-aos="fade-left">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <!-- Languages -->
-        <section class="section">
-            <h2 class="section-title">Languages</h2>
-            <ul class="languages-list">
-                <li><strong>English:</strong> Advanced working proficiency</li>
-                <li><strong>Arabic:</strong> Native</li>
-            </ul>
-        </section>
-    </div>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ahmed Mokhtar. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="Ahmed-cv.pdf" download="Ahmed-Mokhtar-CV.pdf">
+                    <i class="fas fa-download"></i> Download CV
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
